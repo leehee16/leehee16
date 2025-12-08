@@ -1,2 +1,6 @@
-## Hi there 👋
- hojin lee
+# repos
+coding/
+data/
+programming/
+
+# projects
