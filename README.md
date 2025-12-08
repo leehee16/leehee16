@@ -1,6 +1,6 @@
 # repos
-coding/
-data/
-programming/
+coding/   
+data/   
+programming/   
 
 # projects
