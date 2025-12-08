@@ -82,16 +82,19 @@
 
 
 ## 📁 Repositories
-▸ [coding/](https://github.com/leehee16/hojin-coding)  알고리즘, 코딩테스트   
-▸ [data/](https://github.com/leehee16/hojin-data)  데이터 분석, AI, 전처리, 시각화, 파이프라인   
-▸ [programming/](https://github.com/leehee16/hojin-programming)  백엔드, 프로그램   
-▸ [journal/](https://github.com/leehee16/hojin-journal)  블로그, 프론트엔드, UX
+[![GitHub Last Commit](https://img.shields.io/github/last-commit/leehee16/hojin-coding?style=flat-square&color=FF6B6B)](https://github.com/leehee16/hojin-coding) [![GitHub Commit Count](https://img.shields.io/github/commit-activity/y/leehee16/hojin-coding?style=flat-square&color=A8E6CF)](https://github.com/leehee16/hojin-coding) ▸ [coding/](https://github.com/leehee16/hojin-coding)  알고리즘, 코딩테스트   
+
+[![GitHub Last Commit](https://img.shields.io/github/last-commit/leehee16/hojin-data?style=flat-square&color=FF6B6B)](https://github.com/leehee16/hojin-data) [![GitHub Commit Count](https://img.shields.io/github/commit-activity/y/leehee16/hojin-data?style=flat-square&color=A8E6CF)](https://github.com/leehee16/hojin-data) ▸ [data/](https://github.com/leehee16/hojin-data)  데이터 분석, AI, 전처리, 시각화, 파이프라인   
+
+[![GitHub Last Commit](https://img.shields.io/github/last-commit/leehee16/hojin-programming?style=flat-square&color=FF6B6B)](https://github.com/leehee16/hojin-programming) [![GitHub Commit Count](https://img.shields.io/github/commit-activity/y/leehee16/hojin-programming?style=flat-square&color=A8E6CF)](https://github.com/leehee16/hojin-programming) ▸ [programming/](https://github.com/leehee16/hojin-programming)  백엔드, 프로그램   
+
+[![GitHub Last Commit](https://img.shields.io/github/last-commit/leehee16/hojin-journal?style=flat-square&color=FF6B6B)](https://github.com/leehee16/hojin-journal) [![GitHub Commit Count](https://img.shields.io/github/commit-activity/y/leehee16/hojin-journal?style=flat-square&color=A8E6CF)](https://github.com/leehee16/hojin-journal) ▸ [journal/](https://github.com/leehee16/hojin-journal)  블로그, 프론트엔드, UX
 
 ## 🚀 Project
-▸ [ADBIAS](https://github.com/leehee16/ADBIAS)  채점자 편향 추정 및 주입에 관한 논문  
+[![Contributors](https://img.shields.io/github/contributors/leehee16/ADBIAS?style=flat-square&color=FFD3B6)](https://github.com/leehee16/ADBIAS) ▸ [ADBIAS](https://github.com/leehee16/ADBIAS)  채점자 편향 추정 및 주입에 관한 논문  
 
 ## 🔧 In Progress
-▸ [automation-refactoring/](https://github.com/leehee16/new_automation)  파이썬 리팩토링 진행 중
+[![GitHub Last Commit](https://img.shields.io/github/last-commit/leehee16/new_automation?style=flat-square&color=FF6B6B)](https://github.com/leehee16/new_automation) [![GitHub Commit Count](https://img.shields.io/github/commit-activity/y/leehee16/new_automation?style=flat-square&color=A8E6CF)](https://github.com/leehee16/new_automation) ▸ [automation-refactoring/](https://github.com/leehee16/new_automation)  파이썬 리팩토링 진행 중
 
 ## 🔴 privite and pause
 ▸ [hoss-DAE-simulation](https://github.com/leehee16/hoss-DAE-simulation) : 은행 유저로 부터 DW구축   
