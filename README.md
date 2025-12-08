@@ -85,6 +85,7 @@
 ▸ [coding/](https://github.com/leehee16/hojin-coding)  알고리즘, 코딩테스트   
 ▸ [data/](https://github.com/leehee16/hojin-data)  데이터 분석, AI, 전처리, 시각화, 파이프라인   
 ▸ [programming/](https://github.com/leehee16/hojin-programming)  백엔드, 프로그램
+▸ [journal/](https://github.com/leehee16/hojin-journal)  블로그, 프론트엔드, UX
 
 ## 🚀 Project
 ▸ [ADBIAS](https://github.com/leehee16/ADBIAS)  채점자 편향 추정 및 주입에 관한 논문  
