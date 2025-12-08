@@ -5,7 +5,7 @@
     <td valign="top" width="80%">
       <h4>👋 이호진</h4>
       <p>데이터가 좋아서➡️</p>
-      <br>이것저것 만들어보고 있어요.</p>
+      <p>이것저것 만들어보고 있어요.</p>
       <p>조금씩 배우면서 성장하는중 ...</p>
       <p>🌱전문가가 될거야👩‍💻</p>
     <!-- ✅ LEFT COLUMN : Data / ML + Data Engineering -->
