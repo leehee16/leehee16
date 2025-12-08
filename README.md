@@ -91,5 +91,13 @@
 ▸ [ADBIAS](https://github.com/leehee16/ADBIAS)  채점자 편향 추정 및 주입에 관한 논문  
 
 ## 🔧 In Progress
-▸ [automation-refactoring/](https://github.com/leehee16/new_automation) : 파이썬 리팩토링 진행 중
+▸ [automation-refactoring/](https://github.com/leehee16/new_automation)  파이썬 리팩토링 진행 중
 
+## 🔴 privite and pause
+▸ (hoss-DAE-simulation)[https://github.com/leehee16/hoss-DAE-simulation] : 은행 유저로 부터 DW구축
+▸ (kafka-producer)[https://github.com/leehee16/hojin-kafka-producer] : 프로듀서 CI/CD용 
+▸ (monitoring-task-automation)[https://github.com/leehee16/monitoring-task-automation] : 초기 코드 
+▸ (kpmg-future-ax)[https://github.com/leehee16/kpmg-future-ax] : 실습자료
+▸ 인퍼런스 실험 자동화
+▸ digits-research
+▸ industry-agent & front
